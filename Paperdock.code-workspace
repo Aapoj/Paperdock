@@ -1,0 +1,23 @@
+{
+  "folders": [{ "path": "." }],
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Paperdock - Run",
+        "type": "process",
+        "command": "python",
+        "args": ["src/paperdock.py"],
+        "problemMatcher": []
+      },
+      {
+        "label": "Paperdock - Test",
+        "type": "process",
+        "command": "python",
+        "args": ["src/test_engine.py"],
+        "group": "test",
+        "problemMatcher": []
+      }
+    ]
+  }
+}

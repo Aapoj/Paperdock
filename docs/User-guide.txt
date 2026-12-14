@@ -1,0 +1,104 @@
+PAPERDOCK 1.0    |    Portable edition for Windows x64
+
+Getting started
+---------------
+1. In File Explorer, right-click the ZIP and choose Extract All.
+2. Open the extracted Paperdock folder and double-click Paperdock.exe.
+   Keep the _internal folder beside the application.
+3. Choose a tool. Drop your files into the window or press Ctrl+O.
+4. Review the selection and file name. Use the folder button beside
+   Save to if you want to change the destination, then run the tool.
+
+No Python, Office, web server, account or separate OCR installation is
+required. The first launch may take a few seconds. This personal build is
+unsigned. Use only a copy you trust and follow your Windows security policy.
+
+Your documents
+--------------
+Paperdock processes documents locally. It has no upload function, account,
+analytics, online OCR or automatic update check. It keeps no job history or
+recent-file database. The default destination is the Paperdock folder in
+your Windows user profile. Existing files are never replaced. Repeated names
+receive a number, such as Combined (2).pdf.
+
+Use a private, local folder outside OneDrive, Dropbox and other automatic
+sync or backup services for BOTH inputs and outputs. A local path alone
+does not ensure that a folder is unsynced. Windows and other software may
+keep file history, thumbnails or backups. Disconnecting from the internet
+is fine. You can try the app offline with a nonsensitive sample first.
+
+Output files are staged in a temporary .paperdock-... subfolder of your
+chosen destination during each job. Normal completion, errors and cancellation
+clean up staged files. A crash or forced shutdown may leave files there.
+Cancel stops between processing steps. Some large pages take time.
+
+Password prompts unlock PDFs for this session. Every output is unprotected
+unless you use Protect PDF and set a new password. Protect PDF uses AES-256
+and accepts passwords up to 40 UTF-8 bytes. Keep passwords somewhere safe.
+
+Working with files
+------------------
+Merge to PDF       Mix PDFs and photos. Drag items to change order. Select
+                   a multi-page item and use Pages to include only part of
+                   it. For photos, A4 and Letter rotate to fit, with margins.
+                   Fit image size uses the aspect ratio at 200 dpi.
+
+Organize pages     Select a thumbnail, then drag or use the arrow buttons.
+                   Rotate turns a page clockwise. Remove deletes it from
+                   the new copy. Reset restores the original layout.
+                   Page labels always refer to the original page numbers.
+
+Split & extract    Every N pages creates a PDF for each group of N pages.
+                   Set N to 1 for individual pages. Extract into one PDF
+                   accepts a list such as 5, 1-3. One PDF per range makes
+                   two files from 1-3, 5-7. Page numbering starts at 1.
+
+Compress PDF       Lossless keeps full image quality. Balanced and Smaller
+                   file recompress high-resolution images. Size savings
+                   vary. See the completion window for the actual result.
+
+Protect PDF        Add an opening password, change an existing password,
+                   or save an unlocked copy after entering the password.
+
+Clean up scans     Import photos or TIFF scans. Select a single-frame image
+                   and drag a box in Crop. Rotation follows cropping.
+                   Choose original, enhanced color, grayscale or black and
+                   white. Export one PDF or separate PNG or JPG images.
+
+Recognize text     Make an image-based searchable PDF or UTF-8 text file
+                   from photos or PDF pages. English OCR is bundled.
+                   Existing PDF text copies selectable text without OCR.
+                   OCR rebuilds pages as images, so keep the original file.
+                   Check spelling, dates, amounts and numbers manually.
+
+PDF to images      Export each page as JPG, PNG, WebP, TIFF or BMP. Higher
+                   DPI means larger files. Pages lets you select a subset.
+
+Convert images     Convert a batch or limit the longest side in pixels.
+                   Quality applies to JPG and WebP. JPG and BMP flatten
+                   transparency onto white. Multi-page TIFFs are split.
+
+Choose files       PDF, JPG/JPEG, PNG, WebP, BMP, AVIF or TIFF/TIF, depending
+                   on the tool. Use still images. HEIC and Office documents
+                   are outside this edition. For iPhone photos saved as HEIC,
+                   export a JPEG copy on the device first.
+
+Shortcuts
+---------
+Ctrl+O             Choose files
+Double-click       Preview the source or edited photo
+Alt+Up / Alt+Down  Move the selected item earlier or later
+Delete             Remove an item while the list has focus
+Ctrl+Enter         Start processing
+F1                 Help
+
+Before sharing
+--------------
+Check the saved copy, especially if the original had signatures, forms,
+bookmarks, attachments, layers or interactive links. PDF changes may alter
+or invalidate those features. This app is not a redaction, malware scanning
+or document sanitization tool. Deleting pages or cropping is not a guarantee
+that all hidden information was removed. Use trusted documents only.
+
+For build instructions, see README.md in the project or Source folder.
+Third-party credits and license texts are in the licenses folder.
